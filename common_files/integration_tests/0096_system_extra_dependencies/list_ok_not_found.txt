@@ -21,6 +21,8 @@ libintlc.so.5
 libirng.so
 libnvJitLink.so.12
 libnvJitLink.so.13
+librocrand.so.1
 libsvml.so
 libsycl.so.8
+libsycl.so.9
 {% endif %}
